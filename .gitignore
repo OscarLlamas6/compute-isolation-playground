@@ -1,0 +1,66 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled / generated
+*.o
+*.so
+*.a
+bin/
+dist/
+target/
+
+# VM artifacts
+*.qcow2
+*.vmdk
+*.vdi
+*.iso
+*.ova
+*.img
+
+# Container artifacts
+result
+result-*
+*.tar
+
+# Kernel build
+*.ko
+vmlinux
+bzImage
+
+# eBPF compiled
+*.bpf.o
+
+# Secrets
+.env
+*.key
+*.pem
+id_rsa
+id_ed25519
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Go
+vendor/
+
+# Rust
+target/
+
+# Logs
+*.log
+core
+core.*
